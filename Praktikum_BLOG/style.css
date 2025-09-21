@@ -1,0 +1,180 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #06162f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #000000;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e7e7e7;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+nav a.active {
+    color: #58a6ff;
+    border-bottom: 2px solid #58a6ff;
+}
+
+main {
+    padding: 40px 0;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-title h2 {
+    margin-bottom: 5px;
+    font-size: 2.5rem;
+}
+
+.food-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background-color: #000000;
+    border: 1px solid #e7e7e7;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+}
+
+.food-card h3 {
+    margin: 15px 20px 10px 20px;
+    color: #58a6ff;
+}
+
+.food-card p {
+    margin: 0 20px 20px 20px;
+    flex-grow: 1; 
+}
+
+.recipe-card {
+    background-color: #000000;
+    border: 1px solid #e7e7e7;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.recipe-card h3 { 
+    margin-top: 0; 
+    color: #58a6ff; 
+}
+
+.recipe-card h4 { 
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 5px; 
+}
+
+.recipe-card ul, .recipe-card ol { 
+    padding-left: 20px; 
+}
+
+.contact-info {
+    background-color: #000000;
+    border: 1px solid #e7e7e7;
+    border-radius: 8px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-info p { font-size: 1.1rem; }
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+@media (max-width: 800px) {
+    .food-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    nav ul li {
+        margin-left: 0;
+    }
+
+    .food-list {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title h2 {
+        font-size: 2rem;
+    }
+}
